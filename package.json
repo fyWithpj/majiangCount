@@ -1,17 +1,19 @@
 {
-  "name": "electron-vue-vite",
+  "name": "majiangCount",
   "version": "28.1.0",
   "main": "dist-electron/main/index.js",
-  "description": "Really simple Electron + Vue + Vite boilerplate.",
-  "author": "草鞋没号 <308487730@qq.com>",
+  "description": "A mahjong scoring tool for calculating promotion conditions and optimal strategies in mahjong tournaments.",
+  "author": "Billy <304472026@qq.com>",
   "license": "MIT",
-  "private": true,
   "keywords": [
+    "mahjong",
+    "麻将",
+    "scoring",
+    "计分器",
     "electron",
-    "rollup",
-    "vite",
     "vue3",
-    "vue"
+    "typescript",
+    "vite"
   ],
   "debug": {
     "env": {

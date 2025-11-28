@@ -1,0 +1,92 @@
+{
+  "dealerScoreTable": {
+    "description": "庄家点数速查，括号内是自摸时每家应付",
+    "scoreData": {
+      "1番": {
+        "30符": { "ron": 1500, "tsumo": 500 },
+        "40符": { "ron": 2000, "tsumo": 700 }
+      },
+      "2番": {
+        "20符": { "ron": "RIM", "tsumo": 700 },
+        "25符": { "ron": 2400, "tsumo": "TIM" },
+        "30符": { "ron": 2900, "tsumo": 1000 },
+        "40符": { "ron": 3900, "tsumo": 1300 }
+      },
+      "3番": {
+        "20符": { "ron": "RIM", "tsumo": 1300 },
+        "25符": { "ron": 4800, "tsumo": 1600 },
+        "30符": { "ron": 5800, "tsumo": 2000 },
+        "40符": { "ron": 7700, "tsumo": 2600 },
+        "60符": { "type": "满贯", "ron": 12000, "tsumo": 4000 }
+      },
+      "4番": {
+        "20符": { "ron": "RIM", "tsumo": 2600 },
+        "25符": { "ron": 9600, "tsumo": 3200 },
+        "30符": { "type": "满贯", "ron": 12000, "tsumo": 4000 }
+      },
+      "5番": { "20符": { "type": "满贯", "ron": 12000, "tsumo": 4000 }},
+      "6番": { "20符": { "type": "跳满", "ron": 18000, "tsumo": 6000 }},
+      "7番": { "20符": { "type": "跳满", "ron": 18000, "tsumo": 6000 }},
+      "8番": { "20符": { "type": "倍满", "ron": 24000, "tsumo": 8000 }},
+      "9番": { "20符": { "type": "倍满", "ron": 24000, "tsumo": 8000 }},
+      "10番": { "20符": { "type": "倍满", "ron": 24000, "tsumo": 8000 }},
+      "11番": { "20符": { "type": "三倍满", "ron": 36000, "tsumo": 12000 }},
+      "12番": { "20符": { "type": "三倍满", "ron": 36000, "tsumo": 12000 }},
+      "13番": { "20符": { "type": "累计役满", "ron": 48000, "tsumo": 16000 }},
+      "双倍役满": { "20符": { "type": "双倍役满", "ron": 96000, "tsumo": 32000 }},
+      "三倍役满": { "20符": { "type": "三倍役满", "ron": 144000, "tsumo": 48000 }}
+    }
+  },
+  "playerScoreTable": {
+    "description": "闲家点数速查表，括号内大数是自摸时庄家应付，小数是闲家应付",
+    "scoreData": {
+      "1番": {
+        "30符": { "ron": 1000, "tsumo": { "dealer": 500, "player": 300 } },
+        "40符": { "ron": 1300, "tsumo": { "dealer": 700, "player": 400 } }
+      },
+      "2番": {
+        "20符": { "ron": "RIM", "tsumo": { "dealer": 700, "player": 400 } },
+        "25符": { "ron": 1600, "tsumo": "TIM" },
+        "30符": { "ron": 2000, "tsumo": { "dealer": 1000, "player": 500 } },
+        "40符": { "ron": 2600, "tsumo": { "dealer": 1300, "player": 700 } },
+        "50符": { "ron": 3200, "tsumo": { "dealer": 1600, "player": 800 } }
+      },
+      "3番": {
+        "20符": { "ron": "RIM", "tsumo": { "dealer": 1300, "player": 700 } },
+        "25符": { "ron": 3200, "tsumo": { "dealer": 1600, "player": 800 } },
+        "30符": { "ron": 3900, "tsumo": { "dealer": 2000, "player": 1000 } },
+        "40符": { "ron": 5200, "tsumo": { "dealer": 2600, "player": 1300 } },
+        "50符": { "ron": 6400, "tsumo": { "dealer": 3200, "player": 1600 } },
+        "60符": { "type": "满贯", "ron": 8000, "tsumo": { "dealer": 4000, "player": 2000 } }
+      },
+      "4番": {
+        "20符": { "ron": "RIM", "tsumo": { "dealer": 2600, "player": 1300 } },
+        "25符": { "ron": 6400, "tsumo": { "dealer": 3200, "player": 1600 } },
+        "30符": { "type": "满贯", "ron": 8000, "tsumo": { "dealer": 4000, "player": 2000 } }
+      },
+      "5番": { "20符": { "type": "满贯", "ron": 8000, "tsumo": { "dealer": 4000, "player": 2000 } }},
+      "6番": { "20符": { "type": "跳满", "ron": 12000, "tsumo": { "dealer": 6000, "player": 3000 } }},
+      "7番": { "20符": { "type": "跳满", "ron": 12000, "tsumo": { "dealer": 6000, "player": 3000 } }},
+      "8番": { "20符": { "type": "倍满", "ron": 16000, "tsumo": { "dealer": 8000, "player": 4000 } }},
+      "9番": { "20符": { "type": "倍满", "ron": 16000, "tsumo": { "dealer": 8000, "player": 4000 } }},
+      "10番": { "20符": { "type": "倍满", "ron": 16000, "tsumo": { "dealer": 8000, "player": 4000 } }},
+      "11番": { "20符": { "type": "三倍满", "ron": 24000, "tsumo": { "dealer": 12000, "player": 6000 } }},
+      "12番": { "20符": { "type": "三倍满", "ron": 24000, "tsumo": { "dealer": 12000, "player": 6000 } }},
+      "13番": { "20符": { "type": "累计役满", "ron": 32000, "tsumo": { "dealer": 16000, "player": 8000 } }},
+      "双倍役满": { "20符": { "type": "双倍役满", "ron": 64000, "tsumo": { "dealer": 32000, "player": 16000 } }},
+      "三倍役满": { "20符": { "type": "三倍役满", "ron": 96000, "tsumo": { "dealer": 48000, "player": 24000 } }}
+    }
+  },
+  "specialTerms": {
+    "IM": "Impossible - 不可能的组合",
+    "RIM": "Riichi Impossible - 立直不可能",
+    "TIM": "Tsumo Impossible - 自摸不可能"
+  },
+  "scoreTypes": {
+    "满贯": "Mangan",
+    "跳满": "Haneman", 
+    "倍满": "Baiman",
+    "三倍满": "Sanbaiman",
+    "累计役满": "Counted Yakuman"
+  }
+}
