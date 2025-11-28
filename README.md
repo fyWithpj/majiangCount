@@ -43,7 +43,7 @@
 
 ```bash
 # 克隆项目
-git clone https://github.com/yourusername/majiangCount.git
+git clone https://github.com/fyWithpj/majiangCount.git
 
 # 进入项目目录
 cd majiangCount
@@ -164,9 +164,9 @@ electron_builder_binaries_mirror=https://npmmirror.com/mirrors/electron-builder-
 
 ## 👤 作者
 
-**草鞋没号**
+**比尔**
 
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: [@fyWithpj](https://github.com/fyWithpj)
 - Email: 308487730@qq.com
 
 ## 🙏 致谢
